@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C4076">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Srpski">
+<meta name="description" content="Serbisch lernen für Luka und Sava – A1 bis B2, Kyrillisch, Geschichte und Kultur.">
+<title>Srpski sa tatom</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <button id="btnBack" class="icon-btn" aria-label="Zurück" hidden>‹</button>
+    <div id="brand"><span class="flag" aria-hidden="true"></span><span id="title">Srpski sa tatom</span></div>
+    <div class="top-actions">
+      <button id="btnSheets" class="icon-btn" aria-label="Arbeitsblätter &amp; PDF" title="Arbeitsblätter &amp; PDF">📄</button>
+      <button id="btnSettings" class="icon-btn" aria-label="Einstellungen" title="Einstellungen">⚙️</button>
+      <button id="btnProfile" class="avatar-btn" aria-label="Profil wechseln" title="Profil wechseln">🙂</button>
+    </div>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <nav id="nav" aria-label="Hauptmenü">
+    <a href="#/home" data-r="home"><span>🏠</span><small>Start</small></a>
+    <a href="#/kurs" data-r="kurs"><span>📚</span><small>Kurs</small></a>
+    <a href="#/kultur" data-r="kultur"><span>🏰</span><small>Kultur</small></a>
+    <a href="#/spass" data-r="spass"><span>🎮</span><small>Spaß</small></a>
+    <a href="#/fortschritt" data-r="fortschritt"><span>📈</span><small>Fortschritt</small></a>
+  </nav>
+</div>
+<div id="tooltip" role="status" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="modal" hidden><div class="modal-box" role="dialog" aria-modal="true"></div></div>
+<div id="busy" hidden><div class="spinner"></div><p id="busyText">PDF wird erstellt …</p></div>
+<div id="pdfHost" aria-hidden="true"></div>
+<div id="printRoot" aria-hidden="true"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script src="data.js"></script>
+<script src="culture.js"></script>
+<script src="jspdf.umd.min.js" defer></script>
+<script src="html2canvas.min.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

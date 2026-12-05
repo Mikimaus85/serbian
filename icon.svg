@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="0" fill="#0C4076"/>
+  <rect width="512" height="171" fill="#C6363C"/>
+  <rect y="341" width="512" height="171" fill="#F4F1EC"/>
+  <circle cx="256" cy="256" r="150" fill="#ffffff" stroke="#D4A017" stroke-width="14"/>
+  <text x="256" y="318" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="190" font-weight="700" fill="#0C4076">Ћ</text>
+</svg>
